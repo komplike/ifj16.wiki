@@ -1,1 +1,1 @@
-lul error 404 !
+#Wiki stranka IFJ projektu
