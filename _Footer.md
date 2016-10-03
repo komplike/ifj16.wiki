@@ -1,0 +1,1 @@
+toto je footer wiki
