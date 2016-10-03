@@ -6,4 +6,5 @@ TODO list
 * spravit kostru projektu
 * rozdelit ulohy medzi clenov
 * milestones
+
 ...
