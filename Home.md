@@ -1,1 +1,1 @@
-Welcome to the ifj16 wiki!
+lul error 404 !
