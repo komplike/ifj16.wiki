@@ -1,1 +1,1 @@
-toto je footer wiki
+2016
